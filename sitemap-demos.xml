@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/attendance-tracker/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/column-chart/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/conditional-formatting/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/create/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/data-validation/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/expense-report/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/format-cells/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/formulas/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/protection/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/tables/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/excel/yearly-sales/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/index.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/annotations/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/bookmark/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/bulletsAndLists/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/default/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/digital-signature-validation/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/digitalSignature/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/documentSettings/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/encryption/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/extractImage/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/extractText/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/find-text/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/formFillings/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/grid-drawing/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/header-and-footer/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/helloWorld/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/imageInsertion/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/jobApplication/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/layer/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/mergeDocuments/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/pageSettings/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/rearrangePages/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/redaction/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/rtlText/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/shapes/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/splitPdf/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/textFlow/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/pdf/watermarkPdf/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/chart/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/create-presentation/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/find-and-highlight/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/find-and-replace/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/header-and-footer/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/image/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/slide/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/powerpoint/table/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/barChart/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/bookmarks/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/createEquation/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/createLatex/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/documentSettings/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/editEquation/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/editLatex/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/formatTable/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/formFillingAndProtection/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/forms/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/headerFooter/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/helloWorld/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/htmlToWord/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/imageInsertion/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/pieChart/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/shapes/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/styles/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    <url>
+    <loc>https://ej2.syncfusion.com/javascript/demos/word/tableStyles/</loc>
+    <lastmod>2026-11-27</lastmod>
+    </url>
+    
+    </urlset>

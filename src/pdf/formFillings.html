@@ -1,0 +1,164 @@
+<div class="control-section">
+    <p class="description">
+        Please note that Adobe Reader or its equivalent is required to view the resultant document.
+    </p>
+    <div class="form-group">
+        <label for="name">Name</label>
+        <input id="name" class="e-input" type="text" placeholder="John Milton" value="John Milton" />
+    </div>
+    <div class="form-group">
+        <label for="gender">Gender</label>
+        <input id="gender" type="text" />
+    </div>
+    <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input id="dob" type="text" />
+    </div>
+    <div class="form-group">
+        <label for="email">Email ID</label>
+        <input id="email" class="e-input" type="text" placeholder="john.milton@example.com"
+            value="john.milton@example.com" />
+    </div>
+    <div class="form-group">
+        <label for="state">Coming from</label>
+        <input id="state" type="text" />
+    </div>
+    <!-- Newsletter -->
+    <div class="form-group">
+        <div class="inline">
+            <input id="newsletter" type="checkbox" />
+            <label for="newsletter" style="font-weight: 600;"></label>
+        </div>
+    </div>
+    <!-- Buttons -->
+    <div class="btn-row">
+        <button id="btnViewTemplate" class="e-btn">View Template</button>
+        <button id="btnFillForm" class="e-btn">Fill Form</button>
+        <button id="btnFillFlatten" class="e-btn">Fill And Flatten</button>
+    </div>
+</div>
+<div id="action-description">
+    <p>
+        This sample demonstrates how to fill and flatten the form fields to personalize your PDF document.It is also
+        possible to create, edit, and delete the form fields using the <a href="https://www.syncfusion.com/document-sdk/javascript-pdf-library" target="_blank" rel="noopener" style="text-decoration: none;">JavaScript PDF Library</a>.
+    </p>
+</div>
+<div id="description">
+    <p>This sample demonstrates the comprehensive form field filling and management features of the Syncfusion
+        JavaScript PDF Library.
+        It showcases how to fill form fields programmatically with data, flatten filled forms into documents, and manage
+        form field properties. The sample demonstrates support for various form field types including text boxes,
+        checkboxes, radio buttons, and dropdown lists for complete form automation and document personalization.</p>
+
+    <p><strong>Key Features</strong></p>
+    <ul>
+        <li><strong>Form field filling</strong> - Programmatically populate PDF form fields with data and values.</li>
+        <li><strong>Multiple field types</strong> - Support for text fields, checkboxes, radio buttons, dropdown lists,
+            signature fields, and more.</li>
+        <li><strong>Form flattening</strong> - Convert filled form fields into static content for final document
+            distribution.</li>
+        <li><strong>Field value retrieval</strong> - Extract current values from form fields for data processing and
+            storage.</li>
+        <li><strong>Field property management</strong> - Modify field properties including appearance, validation rules,
+            and default values.</li>
+        <li><strong>Dynamic form creation</strong> - Create and add new form fields to PDF documents programmatically.
+        </li>
+    </ul>
+
+    <p><strong>Documentation Links</strong></p>
+    <ul>
+        <li><a target="_blank"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields">Form
+                Fields</a></li>
+        <li><a target="_blank"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#filling-form-fields-in-an-existing-pdf-document">Filling
+                Form Fields</a></li>
+        <li><a target="_blank"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#flattening-form-fields-in-a-pdf">Flattening
+                Forms</a></li>
+        <li><a target="_blank"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#marking-form-fields-as-read-only">Read-Only Form Fields</a></li>
+    </ul>
+
+    <p><strong>More Resources</strong></p>
+    <ul>
+        <li><a target="_blank" href="https://ej2.syncfusion.com/javascript/documentation/api/pdf/overview">JavaScript
+                PDF Library API Reference</a></li>
+        <li><a target="_blank" href="https://www.syncfusion.com/document-sdk/javascript-pdf-library">JavaScript PDF
+                Library Overview</a></li>
+    </ul>
+</div>
+<style>
+    :root {
+        --bg: #f7f7f7;
+        --border: #d6d6d6;
+        --text: #333;
+        --primary: #4a90e2;
+        --btn-bg: #e9ecef;
+    }
+    body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        margin: 0;
+    }
+    .card {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 16px 16px 24px;
+        max-width: 920px;
+        margin: 0 auto;
+    }
+    .form-group {
+        margin-bottom: 12px;
+    }
+    label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+    .e-input,
+    .e-dropdownlist,
+    .e-datepicker {
+        width: 100%;
+    }
+    .e-input-group {
+        width: 100%;
+    }
+    input.e-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .inline {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 4px;
+    }
+    .btn-row {
+        display: flex;
+        gap: 12px;
+        margin-top: 14px;
+        flex-wrap: wrap;
+    }
+    .btn {
+        background: var(--btn-bg);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 8px 14px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    .btn.primary {
+        background: var(--primary);
+        color: #fff;
+        border-color: var(--primary);
+    }
+    pre {
+        background: #0f172a;
+        color: #e2e8f0;
+        padding: 12px;
+        border-radius: 6px;
+        overflow: auto;
+    }
+</style>

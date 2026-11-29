@@ -1,0 +1,64 @@
+{
+    "name": "PowerPoint",
+    "directory": "powerpoint",
+    "category": "Document Processing Library",
+    "type": "new",
+    "samples": [
+        {
+            "url": "create-presentation",
+            "name": "Create Presentation",
+            "category": "Getting Started",
+            "description": "This sample demonstrates how to create a PowerPoint presentation from scratch using the JavaScript PowerPoint library.",
+            "type": "new"
+        },
+        {
+            "url": "slide",
+            "name": "Slide",
+            "category": "Slide Elements",
+            "description": "This sample demonstrates how to create and format multiple slides with various layouts, text, images, and tables in a PowerPoint presentation using the JavaScript PowerPoint library.",
+            "type": "new"
+        },
+        {
+            "url": "table",
+            "name": "Table",
+            "category": "Slide Elements",
+            "description": "This sample demonstrates how to create and format tables in a PowerPoint presentation using the JavaScript PowerPoint library.",
+            "type": "new"
+        },
+        {
+            "url": "image",
+            "name": "Image",
+            "category": "Slide Elements",
+            "description": "This sample demonstrates how to add and position images in a PowerPoint presentation using the JavaScript PowerPoint library.",
+            "type": "new"
+        },
+        {
+            "url": "chart",
+            "name": "Chart",
+            "category": "Slide Elements",
+            "description": "This sample demonstrates how to create and customize charts in a PowerPoint presentation using the JavaScript PowerPoint library.",
+            "type": "new"
+        },
+        {
+            "url": "header-and-footer",
+            "name": "Header And Footer",
+            "category": "Slide Elements",
+            "description": "This sample demonstrates how to add headers and footers to slides and notes in a PowerPoint presentation using the JavaScript PowerPoint library.",
+            "type": "new"
+        },
+        {
+            "url": "find-and-replace",
+            "name": "Find and Replace",
+            "category": "Editing",
+            "description": "This sample demonstrates how to find and replace text in an existing PowerPoint presentation using text matching or regular expressions.",
+            "type": "new"
+        },
+        {
+            "url": "find-and-highlight",
+            "name": "Find and Highlight",
+            "category": "Editing",
+            "description": "This sample demonstrates how to search for text and apply highlight color to matching text parts in an existing PowerPoint presentation.",
+            "type": "new"
+        }
+    ]
+}
