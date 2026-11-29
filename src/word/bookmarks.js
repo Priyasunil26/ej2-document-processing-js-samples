@@ -1,0 +1,54 @@
+this.default = function () {
+    var button = new ej.buttons.Button();
+    button.appendTo('#wordBookmarksBtn');
+    button.element.onclick = function () {
+        var doc = ej.docx.WordDocument.create();
+
+        // Get the last section.
+        var section = doc.lastSection;
+
+        // Get the first paragraph in the section.
+        var paragraph = section.body.paragraphs[0];
+        paragraph.appendText("This document demonstrates Essential DocIO's Bookmark functionality.").characterFormat.fontSize = 14;
+        section.body.appendParagraph();
+
+        paragraph = section.body.appendParagraph();
+        paragraph.appendText("1. Inserting Bookmark Text").characterFormat.fontSize = 12;
+        section.body.appendParagraph();
+        paragraph = section.body.appendParagraph();
+
+        // Bookmark
+        paragraph.appendBookmarkStart("Bookmark");
+        paragraph.appendText("Bookmark Text");
+        paragraph.appendBookmarkEnd("Bookmark");
+        section.body.appendParagraph();
+        paragraph = section.body.appendParagraph();
+
+        // Hidden bookmark
+        paragraph.appendBookmarkStart("_HiddenText");
+        var hiddenText = paragraph.appendText("2. Hidden Bookmark Text");
+        hiddenText.characterFormat.fontName = "Comic Sans MS";
+        hiddenText.characterFormat.fontSize = 10;
+        paragraph.appendBookmarkEnd("_HiddenText");
+        section.body.appendParagraph();
+        paragraph = section.body.appendParagraph();
+        paragraph.appendText("3. Nested Bookmarks").characterFormat.fontSize = 12;
+
+        // Nested bookmarks
+        section.body.appendParagraph();
+        paragraph = section.body.appendParagraph();
+        paragraph.appendBookmarkStart("Main");
+        paragraph.appendText(" Main data ");
+        paragraph.appendBookmarkStart("Nested");
+        paragraph.appendText(" Nested data ");
+        paragraph.appendBookmarkStart("NestedNested");
+        paragraph.appendText(" Nested Nested ");
+        paragraph.appendBookmarkEnd("NestedNested");
+        paragraph.appendText(" data Nested ");
+        paragraph.appendBookmarkEnd("Nested");
+        paragraph.appendText(" Data Main ");
+        paragraph.appendBookmarkEnd("Main");
+
+        doc.save('Bookmarks.docx');
+    };
+};
