@@ -9,13 +9,14 @@
         "node": ">=18"
     },
     "dependencies": {
-        "@syncfusion/ej2": "*"
+        "@syncfusion/ej2": "35.2.14"
     },
     "devDependencies": {
         "browser-sync": "^2.29.3",
         "elasticlunr": "0.9.5",
         "fuse.js": "^7.0.0",
-        "gulp": "^4.0.2",
+        "glob": "7.2.3",
+        "gulp": "4.0.2",
         "gulp-cli": "^2.3.0"
     },
     "scripts": {
