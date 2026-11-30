@@ -1,1 +1,1 @@
-window.Locale=
+window.Locale={};

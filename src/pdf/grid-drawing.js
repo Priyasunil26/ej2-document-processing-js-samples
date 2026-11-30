@@ -50,8 +50,9 @@ this.default = function () {
                 ];
                 // Gets the selected style and uses GridTable4 when no style is selected.
                 var selectedStyle = styleDropDown.value === null ||
-                    styleDropDown.value === undefined ? ej.pdf.PdfGridBuiltinStyle.gridTable4
-                    : Number(styleDropDown.value);
+                    styleDropDown.value === undefined ?
+                    ej.pdf.PdfGridBuiltinStyle.gridTable4 :
+                    Number(styleDropDown.value);
                 // Creates the PDF grid and applies the selected built-in style.
                 var grid = new ej.pdf.PdfGrid(dataSource, columns, {
                     builtInStyle: selectedStyle,

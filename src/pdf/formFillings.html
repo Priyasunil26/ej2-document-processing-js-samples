@@ -1,164 +1,198 @@
 <div class="control-section">
+    <br>
     <p class="description">
         Please note that Adobe Reader or its equivalent is required to view the resultant document.
     </p>
     <div class="form-group">
-        <label for="name">Name</label>
-        <input id="name" class="e-input" type="text" placeholder="John Milton" value="John Milton" />
+        <label class="e-label" for="name">Name</label>
+        <input id="name" style="border-bottom: solid black;" />
     </div>
     <div class="form-group">
-        <label for="gender">Gender</label>
-        <input id="gender" type="text" />
+        <label class="e-label" for="gender">Gender</label>
+        <input id="gender" />
     </div>
     <div class="form-group">
-        <label for="dob">Date of Birth</label>
-        <input id="dob" type="text" />
+        <label class="e-label" for="dob">Date of Birth</label>
+        <input id="dob" />
     </div>
     <div class="form-group">
-        <label for="email">Email ID</label>
-        <input id="email" class="e-input" type="text" placeholder="john.milton@example.com"
-            value="john.milton@example.com" />
+        <label class="e-label" for="email">Email ID</label>
+        <input id="email" />
     </div>
     <div class="form-group">
-        <label for="state">Coming from</label>
-        <input id="state" type="text" />
+        <label class="e-label" for="state">Coming from</label>
+        <input id="state" />
     </div>
-    <!-- Newsletter -->
+    <div class="form-group">
+        <label class="e-label" for="barcodeSymbology">Barcode Symbology</label>
+        <input id="barcodeSymbology" />
+    </div>
     <div class="form-group">
         <div class="inline">
             <input id="newsletter" type="checkbox" />
-            <label for="newsletter" style="font-weight: 600;"></label>
+            <label class="e-label" for="newsletter" style="font-weight: 600;">
+                Would you like to receive our Newsletter?
+            </label>
         </div>
     </div>
-    <!-- Buttons -->
     <div class="btn-row">
-        <button id="btnViewTemplate" class="e-btn">View Template</button>
-        <button id="btnFillForm" class="e-btn">Fill Form</button>
-        <button id="btnFillFlatten" class="e-btn">Fill And Flatten</button>
+        <button id="btnViewTemplate" class="e-btn" type="button">View Template</button>
+        <button id="btnFillForm" class="e-btn" type="button">Fill Form</button>
+        <button id="btnFillFlatten" class="e-btn" type="button">Fill And Flatten</button>
     </div>
+    <br>
 </div>
-<div id="action-description">
+<div id="action-description" style="margin-bottom: 10px;">
     <p>
-        This sample demonstrates how to fill and flatten the form fields to personalize your PDF document.It is also
-        possible to create, edit, and delete the form fields using the <a href="https://www.syncfusion.com/document-sdk/javascript-pdf-library" target="_blank" rel="noopener" style="text-decoration: none;">JavaScript PDF Library</a>.
+        This sample demonstrates filling an existing PDF form and adding an application barcode using the selected
+        PDF417, QR, or DataMatrix symbology.
     </p>
 </div>
 <div id="description">
-    <p>This sample demonstrates the comprehensive form field filling and management features of the Syncfusion
-        JavaScript PDF Library.
-        It showcases how to fill form fields programmatically with data, flatten filled forms into documents, and manage
-        form field properties. The sample demonstrates support for various form field types including text boxes,
-        checkboxes, radio buttons, and dropdown lists for complete form automation and document personalization.</p>
-
+    <p>
+        This sample fills form fields in an existing PDF document using the values entered on the page. A unique
+        Application ID is generated for each filled document and encoded using the selected barcode symbology. The
+        Application ID is always flattened, while the remaining form fields can remain editable or be flattened with the
+        complete form.
+    </p>
     <p><strong>Key Features</strong></p>
     <ul>
-        <li><strong>Form field filling</strong> - Programmatically populate PDF form fields with data and values.</li>
-        <li><strong>Multiple field types</strong> - Support for text fields, checkboxes, radio buttons, dropdown lists,
-            signature fields, and more.</li>
-        <li><strong>Form flattening</strong> - Convert filled form fields into static content for final document
-            distribution.</li>
-        <li><strong>Field value retrieval</strong> - Extract current values from form fields for data processing and
-            storage.</li>
-        <li><strong>Field property management</strong> - Modify field properties including appearance, validation rules,
-            and default values.</li>
-        <li><strong>Dynamic form creation</strong> - Create and add new form fields to PDF documents programmatically.
-        </li>
+        <li><strong>Form field filling</strong> - Populate text boxes, checkboxes, radio buttons, and dropdown lists in
+            an existing PDF document.</li>
+        <li><strong>Barcode symbology selection</strong> - Generate PDF417, QR, or DataMatrix barcodes for the
+            Application ID.</li>
+        <li><strong>Application ID flattening</strong> - Always convert the generated Application ID into permanent PDF
+            page content.</li>
+        <li><strong>Form flattening</strong> - Optionally convert all form fields into static document content.</li>
     </ul>
-
     <p><strong>Documentation Links</strong></p>
     <ul>
-        <li><a target="_blank"
+        <li><a target="_blank" rel="noopener noreferrer"
                 href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields">Form
                 Fields</a></li>
-        <li><a target="_blank"
+        <li><a target="_blank" rel="noopener noreferrer"
                 href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#filling-form-fields-in-an-existing-pdf-document">Filling
                 Form Fields</a></li>
-        <li><a target="_blank"
+        <li><a target="_blank" rel="noopener noreferrer"
                 href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#flattening-form-fields-in-a-pdf">Flattening
                 Forms</a></li>
-        <li><a target="_blank"
-                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#marking-form-fields-as-read-only">Read-Only Form Fields</a></li>
-    </ul>
-
-    <p><strong>More Resources</strong></p>
-    <ul>
-        <li><a target="_blank" href="https://ej2.syncfusion.com/javascript/documentation/api/pdf/overview">JavaScript
-                PDF Library API Reference</a></li>
-        <li><a target="_blank" href="https://www.syncfusion.com/document-sdk/javascript-pdf-library">JavaScript PDF
-                Library Overview</a></li>
     </ul>
 </div>
 <style>
     :root {
         --bg: #f7f7f7;
         --border: #d6d6d6;
-        --text: #333;
+        --text: #333333;
         --primary: #4a90e2;
         --btn-bg: #e9ecef;
+        --e-border-color: var(--border);
     }
-    body {
+
+    body.e-dark-mode {
+        --bg: #0b0b0c;
+        --border: rgba(255, 255, 255, 0.42);
+        --text: #ffffff;
+        --btn-bg: #2b2b2b;
+        --e-border-color: var(--border);
+    }
+
+    @media (prefers-contrast: high),
+    (prefers-contrast: more) {
+        :root {
+            --border: #ffffff;
+            --e-border-color: #ffffff;
+        }
+    }
+
+    .control-section {
         font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-        background: var(--bg);
-        color: var(--text);
         margin: 0;
+        padding: 0;
     }
-    .card {
-        border: 1px solid var(--border);
-        border-radius: 8px;
-        padding: 16px 16px 24px;
-        max-width: 920px;
-        margin: 0 auto;
+
+    .description {
+        font-size: 14px;
+        margin-bottom: 12px;
+        color: inherit;
     }
+
     .form-group {
         margin-bottom: 12px;
     }
-    label {
+
+    .e-label {
         display: block;
         font-weight: 600;
         margin-bottom: 6px;
     }
-    .e-input,
-    .e-dropdownlist,
-    .e-datepicker {
-        width: 100%;
-    }
-    .e-input-group {
-        width: 100%;
-    }
-    input.e-input {
-        width: 100%;
-        box-sizing: border-box;
-    }
+
     .inline {
         display: flex;
         align-items: center;
         gap: 8px;
         margin-top: 4px;
     }
+
+    .inline input[type="checkbox"] {
+        width: auto;
+        margin: 0;
+    }
+
+    .inline label {
+        margin: 0;
+    }
+
     .btn-row {
         display: flex;
         gap: 12px;
         margin-top: 14px;
         flex-wrap: wrap;
     }
-    .btn {
-        background: var(--btn-bg);
-        border: 1px solid var(--border);
-        border-radius: 6px;
-        padding: 8px 14px;
-        font-weight: 600;
-        cursor: pointer;
+
+    .form-group .e-input-group.e-control-wrapper {
+        border-bottom: 1 px solid black;
+        border-radius: 4px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        background: transparent;
     }
-    .btn.primary {
-        background: var(--primary);
-        color: #fff;
-        border-color: var(--primary);
+
+    .form-group .e-input {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        height: auto;
     }
-    pre {
-        background: #0f172a;
-        color: #e2e8f0;
-        padding: 12px;
-        border-radius: 6px;
-        overflow: auto;
+
+    .form-group .e-control.e-dropdownlist,
+    .form-group .e-control.e-datepicker {
+        border: none !important;
+    }
+
+    .form-group .e-dropdownlist .e-input-group,
+    .form-group .e-datepicker .e-input-group {
+        border: none !important;
+        padding: 0 !important;
+    }
+
+    .form-group .e-input-group-icon {
+        margin-left: auto;
+    }
+
+    .form-group .e-input-group.e-control-wrapper.e-input-focus {
+        border-color: #0078d4 !important;
+        box-shadow: 0 0 0 1px #0078d4;
+    }
+
+    body.e-dark-mode .form-group .e-input-group.e-control-wrapper,
+    body.e-dark-mode .form-group .e-control.e-textbox,
+    body.e-dark-mode .form-group .e-control.e-filled,
+    body.e-dark-mode .form-group .e-input,
+    body.e-dark-mode .form-group .e-dropdownlist .e-input,
+    body.e-dark-mode .form-group .e-datepicker .e-input {
+        background: transparent !important;
     }
 </style>
