@@ -358,6 +358,7 @@ gulp.task('serve', gulp.series('build', function (done) {
     bs.init({
         server: { baseDir: server.baseDir },
         port: server.port,
+        listen: 'localhost',
         ui: false,
         notify: false,
         open: false,
